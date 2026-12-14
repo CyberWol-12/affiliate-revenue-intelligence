@@ -1,0 +1,42 @@
+Feature,Importance
+num__Acquisition_Cost,0.25443326261678956
+cat__Company_Innovate Industries,0.021502135528303924
+cat__Duration_30 days,0.021065290508443402
+cat__Duration_45 days,0.020782717609139273
+cat__Duration_15 days,0.020671237277792128
+cat__Duration_60 days,0.02045426274476013
+cat__Company_DataTech Solutions,0.020230734442186486
+cat__Company_NexGen Systems,0.0201172103278997
+cat__Target_Audience_All Ages,0.019796881512230316
+cat__Company_TechCorp,0.019549735761540322
+cat__Language_German,0.019513410527850498
+cat__Target_Audience_Women 25-34,0.019469291788046506
+cat__Campaign_Type_Influencer,0.01945446369226802
+cat__Language_English,0.019403102568939658
+cat__Target_Audience_Men 25-34,0.01936920478730393
+cat__Customer_Segment_Health & Wellness,0.019366282622672842
+cat__Customer_Segment_Outdoor Adventurers,0.019089955980746576
+cat__Language_Spanish,0.0189688781218592
+cat__Location_Miami,0.01883498527758107
+cat__Customer_Segment_Tech Enthusiasts,0.01880465192594019
+cat__Customer_Segment_Foodies,0.0186726026952132
+cat__Language_Mandarin,0.018598434589745833
+cat__Company_Alpha Innovations,0.018551517266640297
+cat__Campaign_Type_Display,0.01853380675824601
+cat__Campaign_Type_Search,0.018531500477447005
+cat__Target_Audience_Women 35-44,0.018334532175761264
+cat__Target_Audience_Men 18-24,0.018324933163575124
+cat__Language_French,0.01831934007800937
+cat__Location_Houston,0.01822759707776482
+cat__Campaign_Type_Social Media,0.018200611266494374
+cat__Customer_Segment_Fashionistas,0.018020063571092867
+cat__Location_Chicago,0.018006379296975017
+cat__Campaign_Type_Email,0.01792626056518705
+cat__Location_Los Angeles,0.017730130400503127
+cat__Location_New York,0.017722852645424073
+cat__Channel_Used_Facebook,0.016340619874995754
+cat__Channel_Used_Website,0.016138412940524916
+cat__Channel_Used_Email,0.016019933398847122
+cat__Channel_Used_YouTube,0.015826406656735077
+cat__Channel_Used_Instagram,0.015594649390680533
+cat__Channel_Used_Google Ads,0.01550172008784343
